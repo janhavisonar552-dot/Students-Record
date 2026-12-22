@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5fb;
+    color: #333;
+}
+
+/* Header */
+
+header {
+    background: #673ab7;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main Container */
+
+.container {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+/* Search Box */
+
+.search-section {
+    margin-bottom: 30px;
+}
+
+.search-section input {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+.search-section input:focus {
+    border-color: #673ab7;
+}
+
+/* Record Information */
+
+.record-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.record-info h2 {
+    color: #673ab7;
+}
+
+#studentCount {
+    color: #666;
+}
+
+/* Student Cards */
+
+.student-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.student-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    border-top: 4px solid #673ab7;
+    transition: transform 0.3s;
+}
+
+.student-card:hover {
+    transform: translateY(-5px);
+}
+
+.student-card h3 {
+    color: #673ab7;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.student-card p {
+    margin: 12px 0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.student-card strong {
+    color: #444;
+}
+
+.no-results {
+    text-align: center;
+    font-size: 18px;
+    color: #888;
+    padding: 40px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .student-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .student-container {
+        grid-template-columns: 1fr;
+    }
+
+    .record-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}

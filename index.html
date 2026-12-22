@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Records</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Records</h1>
+        <p>Manage and search student information</p>
+    </header>
+
+    <main class="container">
+
+        <div class="search-section">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search student by name..."
+            >
+        </div>
+
+        <div class="record-info">
+            <h2>All Students</h2>
+            <p id="studentCount"></p>
+        </div>
+
+        <div id="studentContainer" class="student-container">
+            <!-- Student cards will appear here -->
+        </div>
+
+        <p id="noResults" class="no-results" hidden>
+            No students found!
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
